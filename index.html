@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDoList</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        .box {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 16px;
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+
+<body
+    class="flex justify-center items-center min-h-screen p-4">
+    <main
+        class="flex justify-center items-center flex-col gap-8 p-8 bg-slate-700  rounded-3xl shadow-2xl w-full max-w-md">
+        <h1 class="text-3xl font-bold text-white">List</h1>
+        <div class="rounded-2xl flex justify-around items-center gap-3 w-full">
+            <input type="text"
+                class="bg-white/10 border border-white/20 text-white placeholder-slate-400 rounded-2xl h-14 flex-1 p-4 inpt focus:outline-none focus:ring-2 focus:ring-violet-500 transition-all"
+                placeholder="Напиши задачу...">
+            <button
+                class="bg-gradient-to-r from-violet-500 to-pink-500 rounded-2xl h-14 px-6 flex items-center btn text-white font-semibold shadow-lg shadow-violet-500/30 hover:shadow-violet-500/50 hover:scale-105 active:scale-95 transition-all">Add
+                task</button>
+        </div>
+        <div class="container">
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
